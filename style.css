@@ -1,0 +1,241 @@
+body {
+    background-color: #2a1818;
+  
+    color: #f8eaea;
+  
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 3%;
+}
+
+.con {
+    display: grid;
+    grid-template-columns: repeat(3fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.logo {
+    display: flex;
+    background-color: #4b2323;
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    grid-column: 1/1;
+    border-radius: 20px;
+    color: #f8b7b7;
+
+    box-shadow: 0 2px 8px #0003;
+    width: auto;
+}
+
+.logo img {
+    width: 150px;
+    height: auto;
+    margin: 10px;
+}
+
+body img {
+    width: 200px;
+    height: auto;
+}
+
+.header {
+    display: flex;
+    background-color: #7a3a3a;
+    /* rojo ladrillo */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    grid-column: 2/4;
+    border-radius: 20px;
+    color: #f8b7b7;
+    box-shadow: 0 2px 8px #0003;
+}
+
+.menu {
+    display: grid;
+    grid-column: 1/4;
+    grid-row: 2/2;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    padding: 30px;
+    border-radius: 20px;
+    width: auto;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    background-color: #3a2323;
+    /* rojo oscuro */
+    border-radius: 20px;
+    justify-content: space-between;
+}
+
+ul li {
+    padding: 15px 25px;
+    font-size: larger;
+    color: #f8b7b7;
+}
+
+ul li:hover {
+    cursor: pointer;
+    text-decoration: none;
+    background-color: #f8b7b7;
+    color: #3a2323;
+}
+
+.contenedorland {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+    gap: 0 20px;
+}
+
+.barra {
+    display: flex;
+    background-color: #441b1b;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 20px;
+    color: #f8d57e;
+    padding: 10px;
+}
+
+.pioneros {
+    background-color: #501414;
+    grid-column: 2/4;
+    border-radius: 20px;
+}   
+
+.r {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    justify-items: space-around;
+    gap: 15px;
+    margin: 30px;
+    flex-wrap: wrap;
+}
+
+.r img {
+    background: #2a1818;
+    border-radius: 30px;
+    padding: 10px;
+    max-width: 200px;
+
+}
+
+.botonsid {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    justify-items: center;
+    gap: 15px;
+}
+
+.botonsid button {
+    width: 200px;
+    height: 50px;
+    background: #f8b7b7;
+    color: #3a2323;
+    border: none;
+    border-radius: 15px;
+    font-weight: bold;
+    cursor: pointer;
+
+}
+
+.botonsid button:hover {
+    background: #3a2323;
+    color: #f8b7b7;
+}
+
+.estilos {
+    display: grid;
+    grid-template-columns: repeat(2, 2fr);
+    gap: 20px;
+    flex-wrap: wrap;
+
+}
+
+
+
+.profesorp {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    border-radius: 20px;
+    background-color: #3a2323;
+}
+
+
+
+.videos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+.video {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+    background-color: #3a2323;
+    color: #f8b7b7;
+    box-shadow: 0 2px 8px #0003;
+    margin: 10px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+
+.video h1 {
+    margin: 10px;
+}
+
+.video img {
+    border-radius: 20px;
+    margin: 10px;
+    box-shadow: 0 2px 8px #0003;
+}
+
+.footervideo {
+    background-color: #7a3a3a;
+    border-radius: 20px;
+    margin: 10px;
+    color: #f8b7b7;
+}
+
+footer {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    background-color: #4b2323;
+    padding: 20px;
+    box-shadow: 0 2px 8px #0003;
+    border-radius: 20px 20px 0 0;
+}
+
+.footerdatos h3 {
+    font-weight: normal;
+    color: #f8b7b7;
+}
+
+.footerdatos h3,
+.footerdatos h3:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
